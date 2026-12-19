@@ -1,2 +1,2 @@
 # i50-review-data
-This repository contains the data supporting Appendix A of the manuscript on Industry 5.0
+This repository contains the data supporting Appendix A of the manuscript on Industry 5.0. The file lists, for each of the 31 components, the search string applied to the title, author keywords, Keywords Plus and abstract of the 921 articles included in the review, and the number of articles that match. The Matrix sheet gives the result for each article. The source records come from the Web of Science Core Collection (query "Industry 5.0", SCIE and SSCI, English, 26 March 2025) and are not redistributed; the concatenated text can be rebuilt by exporting the same records.
